@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title">
+  <title id="title">Portrait placeholder for Dr. Ethan Brooks</title>
+  <rect width="520" height="520" fill="#eff8ff"/>
+  <circle cx="260" cy="190" r="92" fill="#ffcf7a"/>
+  <path d="M146 520c12-130 86-204 214-204s202 74 214 204" fill="#1fc7a6"/>
+  <path d="M164 176c42-101 174-116 226-16 12 22 16 52 13 80-32-53-87-73-165-68-29 2-53 3-74 4z" fill="#7a4a2a"/>
+  <path d="M221 206c25 20 56 20 80 0" stroke="#083354" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Dental clinic care team</title>
+  <desc id="desc">Three friendly dental professionals standing in a modern clinic.</desc>
+  <rect width="900" height="620" fill="#eff8ff"/>
+  <rect x="78" y="80" width="744" height="470" rx="42" fill="#fff"/>
+  <circle cx="240" cy="225" r="64" fill="#ffcf7a"/>
+  <circle cx="450" cy="205" r="70" fill="#f6b784"/>
+  <circle cx="662" cy="225" r="64" fill="#d99a6c"/>
+  <path d="M153 508c9-109 68-170 170-170s160 61 169 170" fill="#1683d8"/>
+  <path d="M354 508c9-119 76-188 192-188s182 69 192 188" fill="#1fc7a6"/>
+  <path d="M509 508c9-109 68-170 170-170s160 61 169 170" fill="#0a528e"/>
+  <path d="M207 223c27 21 63 21 91 0" stroke="#083354" stroke-width="10" stroke-linecap="round"/>
+  <path d="M414 205c28 24 70 24 99 0" stroke="#083354" stroke-width="10" stroke-linecap="round"/>
+  <path d="M628 223c27 21 63 21 91 0" stroke="#083354" stroke-width="10" stroke-linecap="round"/>
+  <path d="M174 155c48-66 132-42 139 42" stroke="#083354" stroke-width="18" stroke-linecap="round"/>
+  <path d="M382 124c60-65 151-38 151 65" stroke="#083354" stroke-width="18" stroke-linecap="round"/>
+  <path d="M609 155c48-66 132-42 139 42" stroke="#083354" stroke-width="18" stroke-linecap="round"/>
+</svg>

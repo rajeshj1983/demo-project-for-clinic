@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title">
+  <title id="title">Portrait placeholder for Dr. Maya Patel</title>
+  <rect width="520" height="520" fill="#dff0ff"/>
+  <circle cx="260" cy="190" r="92" fill="#f6b784"/>
+  <path d="M146 520c12-130 86-204 214-204s202 74 214 204" fill="#1683d8"/>
+  <path d="M167 180c36-118 178-139 231-30 19 40 9 76-12 105-14-72-77-92-153-89-35 2-56 7-66 14z" fill="#083354"/>
+  <path d="M221 206c25 20 56 20 80 0" stroke="#083354" stroke-width="10" stroke-linecap="round"/>
+</svg>
