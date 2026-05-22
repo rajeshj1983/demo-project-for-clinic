@@ -62,6 +62,24 @@ npm start
 3. Keep the default framework preset as Next.js.
 4. Deploy.
 
+## Deploy To GitHub Pages
+
+This project includes `.github/workflows/deploy-github-pages.yml`.
+
+1. Push the project to GitHub.
+2. In GitHub, open the repository settings.
+3. Go to **Pages**.
+4. Set **Build and deployment** source to **GitHub Actions**.
+5. Push to the `main` branch and wait for the workflow to finish.
+
+The workflow currently uses this repository path:
+
+```text
+/demo-project-for-clinic
+```
+
+If you rename the GitHub repository, update `NEXT_PUBLIC_BASE_PATH` in `.github/workflows/deploy-github-pages.yml`.
+
 ## Customization Notes
 
 Most demo content lives in `data/clinicData.js`. Replace the clinic name, tagline, phone, email, address, hours, services, doctors, and testimonials there. Replace placeholder SVGs in `public/images` with real clinic photography before presenting to a client.
