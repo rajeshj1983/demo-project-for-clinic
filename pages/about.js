@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import { clinicInfo } from '../data/clinicData';
+import { sitePath } from '../lib/sitePath';
 
 export default function About() {
   return (
@@ -22,7 +23,7 @@ export default function About() {
               Schedule a Visit
             </Link>
           </div>
-          <img src="/images/clinic-team.svg" alt="Dental clinic team illustration" className="w-full rounded-3xl shadow-soft" />
+          <img src={sitePath('/images/clinic-team.svg')} alt="Dental clinic team illustration" className="w-full rounded-3xl shadow-soft" />
         </div>
       </section>
       <section className="section-padding bg-white dark:bg-slate-900">

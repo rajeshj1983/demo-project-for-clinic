@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { clinicInfo } from '../data/clinicData';
+import { sitePath } from '../lib/sitePath';
 
 export default function Hero() {
   return (
@@ -40,7 +41,7 @@ export default function Hero() {
         </div>
         <div className="relative">
           <img
-            src="/images/clinic-hero.svg"
+            src={sitePath('/images/clinic-hero.svg')}
             alt="Friendly dental clinic treatment room illustration"
             className="h-auto w-full rounded-[2rem] shadow-soft"
           />

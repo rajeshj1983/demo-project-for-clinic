@@ -5,6 +5,7 @@ import ServiceCard from '../components/ServiceCard';
 import DoctorCard from '../components/DoctorCard';
 import TestimonialCarousel from '../components/TestimonialCarousel';
 import { clinicInfo, doctors, services, testimonials } from '../data/clinicData';
+import { sitePath } from '../lib/sitePath';
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
         <meta property="og:title" content={`${clinicInfo.name} | Gentle Dental Care`} />
         <meta property="og:description" content={clinicInfo.tagline} />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="/images/clinic-hero.svg" />
+        <meta property="og:image" content={sitePath('/images/clinic-hero.svg')} />
       </Head>
       <Hero />
 
